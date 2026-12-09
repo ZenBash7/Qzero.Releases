@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160" role="img" aria-label="QZero QA Release">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B3D5C"/>
+      <stop offset="1" stop-color="#1279A8"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="900" height="160" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .shine { animation: sweep 4s ease-in-out infinite; }
+    .dot   { animation: pulse 1.8s ease-in-out infinite; transform-origin: 70px 80px; }
+    .ring  { animation: ring 1.8s ease-out infinite; transform-origin: 70px 80px; }
+    .title { animation: rise .9s ease-out both; }
+    .sub   { animation: rise .9s .25s ease-out both; }
+    @keyframes sweep { 0% { transform: translateX(-900px); } 60%,100% { transform: translateX(900px); } }
+    @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.15); } }
+    @keyframes ring  { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(2.4); opacity: 0; } }
+    @keyframes rise  { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="900" height="160" fill="url(#bg)"/>
+    <rect class="shine" width="900" height="160" fill="url(#shine)"/>
+    <circle class="ring" cx="70" cy="80" r="16" fill="none" stroke="#7FE0C3" stroke-width="3"/>
+    <circle class="dot" cx="70" cy="80" r="16" fill="#7FE0C3"/>
+    <text class="title" x="112" y="78" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#fff">QZero · QA Release</text>
+    <text class="sub" x="114" y="114" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#CFE8F5">Doctor &amp; Patient apps for Android · test builds</text>
+  </g>
+</svg>
